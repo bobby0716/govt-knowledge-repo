@@ -1,0 +1,28 @@
+fastapi==0.115.6
+uvicorn==0.32.1
+python-multipart==0.0.20
+pydantic==2.10.4
+
+# PDF + OCR
+PyMuPDF==1.24.5
+pdf2image==1.17.0
+pytesseract==0.3.10
+Pillow==10.4.0
+
+# Chunking + Embeddings
+langchain-text-splitters==0.3.4
+sentence-transformers==3.3.1
+
+# Vector DB
+chromadb==0.5.23
+
+# LLM (Ollama - local, free)
+ollama==0.4.4
+
+# Frontend
+streamlit==1.41.1
+
+# Utils
+python-dotenv==1.0.1
+requests==2.32.3
+
